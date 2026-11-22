@@ -4,8 +4,8 @@
  */
 
 // ── Configuración Supabase ──────────────────────────────────────────────────
-const SUPABASE_URL = "https://csjnjitjycbnumzodvvv.supabase.co";
-const SUPABASE_KEY = "sb_publishable_QsS5e0fI4PJ90uZfD7vUPA_CxLbz4F6";
+const SUPABASE_URL = "https://rbcruatrbknhaequrwbd.supabase.co";
+const SUPABASE_KEY = "sb_publishable_7AjxANayjSvkUIBk5SWPZA_IayjHk2B";
 const VAPID_PUBLIC_KEY = "BHLJVyKFtqgiVHJQ7ucrin6XZVEHYYNAzRzU3RiQ-oh8BPhxPUrh2tIE_C6IPUSLXgt1uh7K8RwsKOPwtep-Y7c";
 
 const HEADERS = {
