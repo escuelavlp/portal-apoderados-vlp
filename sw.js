@@ -1,5 +1,5 @@
 // Service Worker para Portal Apoderados - Escuela Villa Las Peñas
-const CACHE_NAME = 'villa-las-penas-apoderados-v8';
+const CACHE_NAME = 'villa-las-penas-apoderados-v9';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
